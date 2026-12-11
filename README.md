@@ -75,3 +75,5 @@ This project is for educational purposes as part of the VTU Mini Project curricu
 <img width="750" height="114" alt="ss3" src="https://github.com/user-attachments/assets/9a916163-a865-41b8-9dfa-ad127c26d303" />
 <img width="481" height="412" alt="ss4" src="https://github.com/user-attachments/assets/a6e4db6e-6c8d-461a-b5c4-d73c1da7fdd2" />
 <img width="823" height="545" alt="ss5" src="https://github.com/user-attachments/assets/2aa3c1ea-aa47-4878-a1e1-4de26255004e" />
+
+[miniproject01.ipynb - Colab - Google Chrome 2026-12-11 16-19-08.mp4.zip](https://github.com/user-attachments/files/36211734/miniproject01.ipynb.-.Colab.-.Google.Chrome.2026-12-11.16-19-08.mp4.zip)
